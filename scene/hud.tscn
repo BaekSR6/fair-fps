@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b7lcsy7bo602y"]
 
 [ext_resource type="Script" uid="uid://b8ajq341thbhj" path="res://script/hud.gd" id="1_s3k51"]
-[ext_resource type="Script" uid="uid://b4s0eyqk5wx2v" path="res://scene/cheat_panel.gd" id="2_o8u2p"]
+[ext_resource type="Script" uid="uid://b4s0eyqk5wx2v" path="res://script/cheat_panel.gd" id="2_o8u2p"]
 
 [node name="HUD" type="Control" unique_id=1722907877]
 layout_mode = 3

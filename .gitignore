@@ -1,28 +1,67 @@
+# =========================
+# Python
+# =========================
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# =========================
+# React / Node.js
+# =========================
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+
+# =========================
 # Godot
+# =========================
 .godot/
 .import/
 export_credentials.cfg
 
-# IntelliJ
-.idea/
-*.iml
-out/
-
-# Java
-*.class
-
-# Gradle
-.gradle/
-build/
-
-# Maven
-target/
-
-# Security
+# =========================
+# Environment / Secrets
+# =========================
 .env
 .env.*
 !.env.example
 
-# Windows
+# =========================
+# SQLite
+# =========================
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+*.db-wal
+*.db-shm
+
+# =========================
+# Java / Spring Boot / Gradle
+# =========================
+.gradle/
+build/
+target/
+*.class
+
+# =========================
+# IDE
+# =========================
+.idea/
+.vscode/
+
+# =========================
+# OS
+# =========================
+.DS_Store
 Thumbs.db
-Desktop.ini
+
+# =========================
+# Logs
+# =========================
+*.log
