@@ -1,0 +1,186 @@
+[gd_scene format=3 uid="uid://b7lcsy7bo602y"]
+
+[ext_resource type="Script" uid="uid://b8ajq341thbhj" path="res://script/hud.gd" id="1_s3k51"]
+[ext_resource type="Script" uid="uid://b4s0eyqk5wx2v" path="res://scene/cheat_panel.gd" id="2_o8u2p"]
+
+[node name="HUD" type="Control" unique_id=1722907877]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_s3k51")
+
+[node name="HealthBar" type="ProgressBar" parent="." unique_id=819119395]
+custom_minimum_size = Vector2(220, 24)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -2.0
+offset_top = -27.0
+offset_right = 2.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="AmmoLabel" type="Label" parent="." unique_id=422118037]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -52.0
+offset_top = -23.0
+grow_horizontal = 0
+grow_vertical = 0
+text = "12 / 20"
+
+[node name="CurrencyContainer" type="HBoxContainer" parent="." unique_id=1448863180]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -40.0
+offset_bottom = 40.0
+grow_horizontal = 0
+
+[node name="SilverLabel" type="Label" parent="CurrencyContainer" unique_id=1609990849]
+layout_mode = 2
+text = "SILVER: 0"
+
+[node name="DiamondLabel" type="Label" parent="CurrencyContainer" unique_id=1794349914]
+layout_mode = 2
+text = "DIAMOND: 0"
+
+[node name="TimerLabel" type="Label" parent="." unique_id=577884824]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -21.0
+offset_right = 24.130005
+offset_bottom = 26.49
+grow_horizontal = 2
+text = "03:00"
+
+[node name="MatchStatusLabel" type="Label" parent="." unique_id=2037195401]
+visible = false
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -220.0
+offset_top = 70.0
+offset_right = 220.0
+offset_bottom = 110.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 0.9, 0.35, 1)
+theme_override_font_sizes/font_size = 24
+text = "상대 플레이어 접속 대기 중..."
+horizontal_alignment = 1
+
+[node name="GameOver" type="Control" parent="." unique_id=1805169400]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="ColorRect" parent="GameOver" unique_id=1252189393]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.701961)
+
+[node name="GameOverLabel" type="Label" parent="GameOver" unique_id=1059704556]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 64
+text = "GAME OVER!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CheatPanel" type="Control" parent="." unique_id=1599096596]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("2_o8u2p")
+
+[node name="PanelContainer" type="PanelContainer" parent="CheatPanel" unique_id=1544872947]
+custom_minimum_size = Vector2(280, 0)
+layout_mode = 0
+offset_left = 20.0
+offset_top = 100.0
+offset_right = 64.0
+offset_bottom = 359.0
+
+[node name="MarginContainer" type="MarginContainer" parent="CheatPanel/PanelContainer" unique_id=93216817]
+layout_mode = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 15
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CheatPanel/PanelContainer/MarginContainer" unique_id=881013894]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Title" type="Label" parent="CheatPanel/PanelContainer/MarginContainer/VBoxContainer" unique_id=143808411]
+layout_mode = 2
+text = "FairFPS Cheat Menu"
+
+[node name="HSeparator" type="HSeparator" parent="CheatPanel/PanelContainer/MarginContainer/VBoxContainer" unique_id=563713500]
+layout_mode = 2
+
+[node name="InfiniteHP" type="CheckButton" parent="CheatPanel/PanelContainer/MarginContainer/VBoxContainer" unique_id=770343829]
+layout_mode = 2
+text = "Infinite HP"
+
+[node name="InfiniteAmmo" type="CheckButton" parent="CheatPanel/PanelContainer/MarginContainer/VBoxContainer" unique_id=1563364070]
+layout_mode = 2
+text = "Infinite Ammo"
+
+[node name="SpeedHack" type="CheckButton" parent="CheatPanel/PanelContainer/MarginContainer/VBoxContainer" unique_id=2061403723]
+layout_mode = 2
+text = "Speed Hack"
+
+[node name="RapidFire" type="CheckButton" parent="CheatPanel/PanelContainer/MarginContainer/VBoxContainer" unique_id=1589374147]
+layout_mode = 2
+text = "	Rapid Fire"
+
+[node name="Teleport" type="Button" parent="CheatPanel/PanelContainer/MarginContainer/VBoxContainer" unique_id=1486248913]
+layout_mode = 2
+text = "Teleport
+"
+
+[node name="CurrencyHack" type="Button" parent="CheatPanel/PanelContainer/MarginContainer/VBoxContainer" unique_id=1423169351]
+layout_mode = 2
+text = "Add Currency"
+
+[node name="HSeparator2" type="HSeparator" parent="CheatPanel/PanelContainer/MarginContainer/VBoxContainer" unique_id=341025860]
+layout_mode = 2
+
+[node name="ResetButton" type="Button" parent="CheatPanel/PanelContainer/MarginContainer/VBoxContainer" unique_id=1986212224]
+layout_mode = 2
+text = "Reset All"
+
+[connection signal="toggled" from="CheatPanel/PanelContainer/MarginContainer/VBoxContainer/InfiniteHP" to="CheatPanel" method="_on_infinite_hp_toggled"]
+[connection signal="toggled" from="CheatPanel/PanelContainer/MarginContainer/VBoxContainer/InfiniteAmmo" to="CheatPanel" method="_on_infinite_ammo_toggled"]
+[connection signal="toggled" from="CheatPanel/PanelContainer/MarginContainer/VBoxContainer/SpeedHack" to="CheatPanel" method="_on_speed_hack_toggled"]
+[connection signal="toggled" from="CheatPanel/PanelContainer/MarginContainer/VBoxContainer/RapidFire" to="CheatPanel" method="_on_rapid_fire_toggled"]
+[connection signal="pressed" from="CheatPanel/PanelContainer/MarginContainer/VBoxContainer/Teleport" to="CheatPanel" method="_on_teleport_pressed"]
+[connection signal="pressed" from="CheatPanel/PanelContainer/MarginContainer/VBoxContainer/CurrencyHack" to="CheatPanel" method="_on_currency_hack_pressed"]
+[connection signal="pressed" from="CheatPanel/PanelContainer/MarginContainer/VBoxContainer/ResetButton" to="CheatPanel" method="_on_reset_button_pressed"]
